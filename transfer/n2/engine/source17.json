@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "model": "FeatureTransformer",
+  "source_role": "joint_pretraining_on_original_17_tasks",
+  "default_run_root": "/online1/huangdq_group/liujie/taoyx/trans/revision_runs/qcml_gnn17_rebuild_20261112_110142",
+  "architecture": {
+    "d_model": 64,
+    "dropout": 0.1,
+    "ff_dim": 256,
+    "heads": 2,
+    "layers": 2
+  },
+  "source_input_dim": 14,
+  "source_output_dim": 303,
+  "norm_first": true,
+  "seeds": [
+    {
+      "seed": 0,
+      "weights_sha256": "02a52938c7dde9f0fde580145e4f09d0bf040c97873b022b4649a80c181f8d82",
+      "config_sha256": "7b4e5c91ab988d7d159b371e452b907ed2d38938a4782daee4d9ad94c84e73c3",
+      "default_directory": "/online1/huangdq_group/liujie/taoyx/trans/revision_runs/qcml_gnn17_rebuild_20261112_110142/transformer/seed0",
+      "best_epoch": 611,
+      "epochs_completed": 3000,
+      "prepared_manifest_sha256": "9a86fe733ab1849921bd3d51d84e0aaecbd2758c11123a567251bf816929b12d",
+      "inference_schema_sha256": "466c0156d83525f362fceec5706642f4cf65ad3bb14a84de6c5fd8ce983f8ded"
+    },
+    {
+      "seed": 1,
+      "weights_sha256": "aaa8045ea64eaa4dd4bdd6d77facc87698d4ba4522f183e0100a40adfdc3af70",
+      "config_sha256": "565e160ae6ff47ac7199be595b4519eafb95b1555e6566c9b208229c620c8258",
+      "default_directory": "/online1/huangdq_group/liujie/taoyx/trans/revision_runs/qcml_gnn17_rebuild_20261112_110142/transformer/seed1",
+      "best_epoch": 581,
+      "epochs_completed": 3000,
+      "prepared_manifest_sha256": "9a86fe733ab1849921bd3d51d84e0aaecbd2758c11123a567251bf816929b12d",
+      "inference_schema_sha256": "466c0156d83525f362fceec5706642f4cf65ad3bb14a84de6c5fd8ce983f8ded"
+    },
+    {
+      "seed": 2,
+      "weights_sha256": "2a6c8d758d27c22742cdd1f4e2d6168941c8e7d583483488cbeb7d245205a712",
+      "config_sha256": "5ca160bcbb0f996deb57533e729eb06361cb7f98f9714274a40860dc0523f858",
+      "default_directory": "/online1/huangdq_group/liujie/taoyx/trans/revision_runs/qcml_gnn17_rebuild_20261112_110142/transformer/seed2",
+      "best_epoch": 616,
+      "epochs_completed": 3000,
+      "prepared_manifest_sha256": "9a86fe733ab1849921bd3d51d84e0aaecbd2758c11123a567251bf816929b12d",
+      "inference_schema_sha256": "466c0156d83525f362fceec5706642f4cf65ad3bb14a84de6c5fd8ce983f8ded"
+    }
+  ],
+  "source_task_count": 17,
+  "source_train_records": 2777,
+  "source_validation_records": 605,
+  "source_checkpoint_archive": "QCML_GNN_Joint17_results_20261113_124022.tar.gz",
+  "source_code_archive": "QCML_GNN_Joint17_v1.zip"
+}

@@ -1,0 +1,59 @@
+{
+  "case": "main17",
+  "split_protocol": "historical random_state=42 row split, test_size=0.2; scaler fitted to concatenated rows before splitting as in the historical script",
+  "records": 798,
+  "input_dim": 14,
+  "output_dim": 303,
+  "input_features": [
+    "bondlengths",
+    "no_qubits",
+    "no_parameters",
+    "no_gates",
+    "no_Pauli_strings",
+    "no_electron",
+    "HOMO (eV)",
+    "LUMO (eV)",
+    "system_BeH2",
+    "system_H2",
+    "system_H2O",
+    "system_H4",
+    "system_HeH+",
+    "system_LiH"
+  ],
+  "numeric_features": [
+    "bondlengths",
+    "no_qubits",
+    "no_parameters",
+    "no_gates",
+    "no_Pauli_strings",
+    "no_electron",
+    "HOMO (eV)",
+    "LUMO (eV)"
+  ],
+  "scaler": {
+    "mean": [
+      1.8305016302984698,
+      10.17306245297216,
+      128.37697516930024,
+      23698.66817155756,
+      475.6074742914472,
+      4.444444444444445,
+      -10.879661290111587,
+      3.4543359499094306
+    ],
+    "scale": [
+      0.7885368207746754,
+      3.750314321997837,
+      182.47290146987675,
+      37568.203270827864,
+      325.41441568499584,
+      2.1288117788517353,
+      9.09019522365957,
+      7.019637996511318
+    ]
+  },
+  "model_input": "X; already standardized, do not rescale",
+  "R_units": "angstrom",
+  "frontier_orbital_energies": "eV; input descriptors only",
+  "labels_included": false
+}

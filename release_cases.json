@@ -1,0 +1,34 @@
+{
+  "cases": {
+    "main17": {
+      "records": 798,
+      "input_dim": 14,
+      "output_dim": 303
+    },
+    "joint17": {
+      "records": 605,
+      "input_dim": 14,
+      "output_dim": 303
+    },
+    "n2": {
+      "records": 9,
+      "input_dim": 16,
+      "output_dim": 135
+    },
+    "lih_631gstar": {
+      "records": 30,
+      "input_dim": 14,
+      "output_dim": 434
+    }
+  },
+  "target_source_archives": {
+    "n2": {
+      "filename": "QCML_N2_Finetuning_SampleSize.zip",
+      "sha256": "27b4a8f2a2a2beb5397330e0a93501470b5c647a02958ef3eb78c176becddcd3"
+    },
+    "lih_631gstar": {
+      "filename": "QCML_LiH631_Finetuning_SampleSize.zip",
+      "sha256": "3e9231c83caabdd15c18cf351fb1e3b021d9b4737cf2a3396c6a44f09a820f58"
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "plan_sha256": "f88faaffca1b4b7cd326e9804522fb358948ca82af489683973d85b0229cc757",
+  "tasks": {
+    "0": {
+      "task": {
+        "index": 0,
+        "basis": "sto-3g",
+        "expected_spatial_orbitals": 6,
+        "R_angstrom": 0.8,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": []
+      },
+      "files": {
+        "result.json": "2d3f7e606f220dfff89b94837b8beec6184d9096cd763cea48edd79852763835",
+        "status.json": "1f4ede07f9aa39a199d1088498729144c229a7d580b8ad30e46785297ad97c88",
+        "reference_integrals.npz": "cf910cd92f4aac40eb42f66e096d9633deea0451c04d7a99dbb556fa27145e05",
+        "full_ci.npy": "e69cb078004d9749d1ae7af0f3c5da4ec98013829ce213ae857a068a61e47d87"
+      }
+    },
+    "1": {
+      "task": {
+        "index": 1,
+        "basis": "sto-3g",
+        "expected_spatial_orbitals": 6,
+        "R_angstrom": 1.2,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": []
+      },
+      "files": {
+        "result.json": "856e10d09104d2b65628cfc011752e9f691fe4218182540f21e64762185b1d75",
+        "status.json": "e72b876ad2530362a54797fee625df129417dd935e8e0a2e4bbb99bb26b56c9c",
+        "reference_integrals.npz": "b508232bdcd73f6ab873ac3d8670e5d32065d59f0ef8f63b20258cacaf987f80",
+        "full_ci.npy": "f0f54fd4db60e6048851a445f1a8ad0a13ac4994b2b809cd1aa0addc9ce40622"
+      }
+    },
+    "2": {
+      "task": {
+        "index": 2,
+        "basis": "sto-3g",
+        "expected_spatial_orbitals": 6,
+        "R_angstrom": 1.5475,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": []
+      },
+      "files": {
+        "result.json": "4b9857078bf48652b09e5de05abc2074eb7d6af827ca4f3b7c3dc24b61e57eef",
+        "status.json": "a7852b3d61b6b41352ed17e3cb1af65244d3b2959d68a7f177a1f3311016a188",
+        "reference_integrals.npz": "fe4f9196bac58d99b77033c1749c4e204d297fc23db90188efeada509650a9bd",
+        "full_ci.npy": "5928afa39b3bacbc7e896d6b0657c9937622f57687a5e44999ce5fff712b7647"
+      }
+    },
+    "3": {
+      "task": {
+        "index": 3,
+        "basis": "sto-3g",
+        "expected_spatial_orbitals": 6,
+        "R_angstrom": 2.0,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": []
+      },
+      "files": {
+        "result.json": "3624c0644f222269f1eac909e2c8ab5415194cefaf614a397af075d8f89f8b51",
+        "status.json": "429743ff97a8dde80bffc3583eff11a5e536950bda12969f7408dc5313aa73b9",
+        "reference_integrals.npz": "7b66d8fdb1229b5f9ced3b6fecde0454406c7bdc6a83ae8ab9433dba765f192d",
+        "full_ci.npy": "a334b05b62e659b37700bf983868946093414bb16452da9c016ce3e502d8441d"
+      }
+    },
+    "4": {
+      "task": {
+        "index": 4,
+        "basis": "sto-3g",
+        "expected_spatial_orbitals": 6,
+        "R_angstrom": 2.8,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": []
+      },
+      "files": {
+        "result.json": "dcdf010026c1ac74ada8011ec4012297766c8e41dcf57ce140324b31e7a420fd",
+        "status.json": "3917a58f1d5fbbf2fb8c9e1688980850daa60de5d25b03c62a5b39f9ce031e1d",
+        "reference_integrals.npz": "df16defeb12ad3561aec60d8b27d87e9aa75b8276ebf9fab9057c7f905d50d1d",
+        "full_ci.npy": "7ea4affdc87375763215fb121a6c22b87794a66742557756c65e7c6803d549ca"
+      }
+    },
+    "5": {
+      "task": {
+        "index": 5,
+        "basis": "6-31g*",
+        "expected_spatial_orbitals": 16,
+        "R_angstrom": 0.8,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "9c3c0fa047f7532439afb326dcd6b40f8a626e624dc98a8128b7f6143db765bc",
+        "status.json": "78ca4dff8ef6481f47495f2e6a60c4172eb79ab4758a06e478dc63179089a54f",
+        "reference_integrals.npz": "306c5cef0a6c3d452b78c111c79e4b304eaa341631aa63791e5e053a9f9a98b9",
+        "full_ci.npy": "b10d59d3cb1011dd26aceb3bd95421ae01d9ec130f54c698ebb10fdad421ab0e"
+      }
+    },
+    "6": {
+      "task": {
+        "index": 6,
+        "basis": "6-31g*",
+        "expected_spatial_orbitals": 16,
+        "R_angstrom": 1.2,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "3ab14c6917cc7738a5e9ec6b4b396eebb1e60a673338bcfc7e77ec6f966ec751",
+        "status.json": "80677c3d4eb749f11c3ea28f09599ea86f3bfe7c0f62dd77e1be96aa3120ec02",
+        "reference_integrals.npz": "828f2574fdc3a631f5decd7a860442ead21817becc15fdcf96439cbef0691913",
+        "full_ci.npy": "43b2af459416b972e6869d444358bfe86b487bf8998a7d0b3cea6f88e3aa92fe"
+      }
+    },
+    "7": {
+      "task": {
+        "index": 7,
+        "basis": "6-31g*",
+        "expected_spatial_orbitals": 16,
+        "R_angstrom": 1.5475,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "98f3bd7412c60bd87c3d3bab3c2c630f96e45a271cbfee8a7c8d0240fc716ea1",
+        "status.json": "b9d6d4eb7dcf53b673f0dc6f7374091a90fd2f4ddfc341d5b24f2188cc5988ce",
+        "reference_integrals.npz": "acee5e82214f0083b7ceeb2200e45150e1608fca6e87a3fe31937a06bd0d6ed8",
+        "full_ci.npy": "28f22cd3fbf96170ad623e8acc6b61426c14ad3adb4521b35b83af3505124bf6"
+      }
+    },
+    "8": {
+      "task": {
+        "index": 8,
+        "basis": "6-31g*",
+        "expected_spatial_orbitals": 16,
+        "R_angstrom": 2.0,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "1d72e90b9f6ad8c8c367ea03bfdd0ebc06531ba6a93b1f5dbf0dfdc1d7704bb6",
+        "status.json": "5ad9dec2e92301427a3ebb938849fc6f6efe5d5e5be4e731011988934b43f1ac",
+        "reference_integrals.npz": "74df7e6887ee817bcf9e278d2f8097a2173552cb68884918abc7dec2e8c56438",
+        "full_ci.npy": "1431e684754a6370d1b10017c7d24e3923b29ed226a208eaaffca5beb2855452"
+      }
+    },
+    "9": {
+      "task": {
+        "index": 9,
+        "basis": "6-31g*",
+        "expected_spatial_orbitals": 16,
+        "R_angstrom": 2.8,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "2155fef033344c29f0ea5ca12d0e532a44cb9474e58f02f1c991ee85210e5d68",
+        "status.json": "05445acd73e3c2110e4ecac8f64df8497aada2003f3d0de731898d0be033452f",
+        "reference_integrals.npz": "3da0b286dce0a75520a57d10873a6f73798b6b1dec8798b1105a4d4919a9be18",
+        "full_ci.npy": "c17596c640db4225191f39e740e00e61fee84bc5810ee53af7fe013a41a74fb4"
+      }
+    },
+    "10": {
+      "task": {
+        "index": 10,
+        "basis": "cc-pvdz",
+        "expected_spatial_orbitals": 19,
+        "R_angstrom": 0.8,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "0b4a6136edd9abf7be215df0025d7d25e175e79f35a360c96356d797c68389bb",
+        "status.json": "b103055b9a1c70c845ba2bca7ee5813c28fa5f39915b3f75f0c19a84a85b8603",
+        "reference_integrals.npz": "9c23e8e8281fbece4f16d6615dda7d330f3ff9c90c3a0b6c05197e585fe7af8f",
+        "full_ci.npy": "c5d09617e2f5569fe907e798d43c07da46e0e9b904f3968923787d425af9bc1a"
+      }
+    },
+    "11": {
+      "task": {
+        "index": 11,
+        "basis": "cc-pvdz",
+        "expected_spatial_orbitals": 19,
+        "R_angstrom": 1.2,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "714f355006adca352ea10db27262c0424069b334840848406038c7bf358b4c02",
+        "status.json": "b0cce395e9ca423dd9f2276ea8d4792404fd7dc3f7aa7b3c51394a6dfd246940",
+        "reference_integrals.npz": "b7286d9ac11c610909bd280c2f66fdc99ca51f2ce23cba24edc93f98c9b8ffa2",
+        "full_ci.npy": "bc5883d357b0c0b556eff56b6fb1a97efea0c1f0765542cb93c1cce6c8a80d7d"
+      }
+    },
+    "12": {
+      "task": {
+        "index": 12,
+        "basis": "cc-pvdz",
+        "expected_spatial_orbitals": 19,
+        "R_angstrom": 1.5475,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "003f2262eea750f387520c27e90057f836a81e74c09cbbd37ae3b4a5e2e4bc0a",
+        "status.json": "3a1e5b62fa053431d15298d4a4b77a939481942420f6501fe03b7cbeaa482770",
+        "reference_integrals.npz": "46418b5d406d2b68958c0f391414319894b6ce03f88f96b8a34d724f0199ebe7",
+        "full_ci.npy": "f57c6cdfb77827ae763400c37cc978da05dc0957c2f520de7207819c1645cae4"
+      }
+    },
+    "13": {
+      "task": {
+        "index": 13,
+        "basis": "cc-pvdz",
+        "expected_spatial_orbitals": 19,
+        "R_angstrom": 2.0,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "6cb64231806b17d8fe55a9e9f8a86911e50e0e66c69eb2672b2874c7ef988b8e",
+        "status.json": "f0dc75855ec47fa3a2fe2ab1a0101b2b3c4b0da06156bb296fa9b38f8725b7f5",
+        "reference_integrals.npz": "cf33fd1338d9aba29c5c28b1bef2a0bfb09161b1debb2ef61ef522cb1fb3eb91",
+        "full_ci.npy": "81b771e43636ee6bdeb0ab9d7952704696690991e4c76f4cc783a61950248eac"
+      }
+    },
+    "14": {
+      "task": {
+        "index": 14,
+        "basis": "cc-pvdz",
+        "expected_spatial_orbitals": 19,
+        "R_angstrom": 2.8,
+        "charge": 0,
+        "spin": 0,
+        "electrons": 4,
+        "ncore": 0,
+        "cart": false,
+        "symmetry": true,
+        "candidate_canonical_prefix_spaces": [
+          6,
+          8,
+          10
+        ]
+      },
+      "files": {
+        "result.json": "f2e2611d60180528b0926fbd98630a7c7dd6fda6a9464527c8cb3257b9f11604",
+        "status.json": "61a92e2c7ad43ac303c3c99142f98e0efc40731d21ec10e5b5c4d12755fa9863",
+        "reference_integrals.npz": "1ab53f8adcca71eddcb616dd41757db6710b739bd169e1e9d980a59dda76589e",
+        "full_ci.npy": "17872a78c1be93632fe561d548d3184b7c4b377e605efb75d1a2ec71eae7342c"
+      }
+    }
+  }
+}

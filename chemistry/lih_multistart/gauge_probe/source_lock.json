@@ -1,0 +1,51 @@
+{
+  "scope": "cc-pVDZ four TRAIN points only; current anomaly and two control intervals",
+  "scan_plan_sha256": "d999b5871cfff1278dff04ebd51c2b07bbdcb1926af4094c8a048c921891e5f5",
+  "parameter_map_sha256": "dbc659684c223dab56b7d95c06054b1bfc04f503dafeff23ff4c425d329f0d6d",
+  "points": [
+    {
+      "index": 574,
+      "R_angstrom": 2.49,
+      "files": {
+        "result.json": "542e074b7fc16f937cb2205eb3408c4e02052d84348e2a80aca3321682fb1e97",
+        "gauge.json": "b612ac13ad497095c98e05b9e450b67615d1a7129fb851f6a40f3e83497d5495",
+        "reference_gauge.npz": "8c787fada8b439e01faff39b610eb93691cb5050476da9b43bdd288e0562b148",
+        "seed0/optimized.npz": "31f77ee3a81865e3bbb31de70e2e6e3a3fbbdd75e42d9e9a2865998f3309e2bb",
+        "label_theta.npy": "2a494c5339af1e7eb5c51bd3ce7dddb26ed84d04856825761503cb0dd85111d9"
+      }
+    },
+    {
+      "index": 576,
+      "R_angstrom": 2.51,
+      "files": {
+        "result.json": "8ab2e021bc7986779ba3060e7be5be6b455396fcce2e5e907c1eaae3f2c6be88",
+        "gauge.json": "4dcd05c84615a47a6959fee3791a330ac53ca458adbb9973f1574bf8129a3950",
+        "reference_gauge.npz": "7851a5dca5eb9911c77d6f337febcbbe6a4cb7c9d74a1bbdaa1bfbf1742a447c",
+        "seed0/optimized.npz": "598c32ee0e71d56fa4650e1d190ad97fcd08755d1cea825321c26732f71e6df3",
+        "label_theta.npy": "9ea2531181bc5cc090cc7c97a9f6bf1331a456421f7baef9e6596b1e2ebed787"
+      }
+    },
+    {
+      "index": 577,
+      "R_angstrom": 2.52,
+      "files": {
+        "result.json": "a7c3acdc01cbffba0527bceb6112cd15b87a0bd7ad0da35b1d4934520c6354c2",
+        "gauge.json": "97013edaeb3446915ab09188219be63139368487e1cf590e3357f32acd5c3de1",
+        "reference_gauge.npz": "a2a98d5c23ee96a79bfa54c34eae6600f14814299615d091cb416fc6df1d041f",
+        "seed0/optimized.npz": "d00d2bcff9dd8fe9feed427ad6b0f2d4a2d13c711bfcd9a3a1f1f1ed4574104a",
+        "label_theta.npy": "b8db49d36c4762d715863148fb70fe5fd2485b29be1e0197b8e403706718ab44"
+      }
+    },
+    {
+      "index": 579,
+      "R_angstrom": 2.54,
+      "files": {
+        "result.json": "c8d66064cb986bc44232f5c2e90abfa849d42c41db90347a2ce0c55f57bfef78",
+        "gauge.json": "ce8e14e687b594d6a61f1cfd6752648326a84f2d02ca6f40dc0c32d94993e431",
+        "reference_gauge.npz": "37a00d73b1dc8c99cada09bb24342fce8fb4c5fec95fba647db2a1788dbeeb9c",
+        "seed0/optimized.npz": "1637b3631935e26f141959d2e928755f7e8f695476bbf78958bef529cc083a18",
+        "label_theta.npy": "246e666549d454730d22bc04352f1a44df13eac70de9fb47f279f2dbae566488"
+      }
+    }
+  ]
+}

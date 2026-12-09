@@ -1,0 +1,44 @@
+{
+  "version": "corrected_force_nve_short_v1",
+  "state": "original_QCML_prediction_only",
+  "ansatz": "original_330_parameter_single_exponential_UCCGSD",
+  "dt_au": 2.5,
+  "frames": 3201,
+  "end_time_au": 8000.0,
+  "initial_R_angstrom": 1.5475,
+  "threads": 1,
+  "initial_prediction_Eh": -7.882755609701561,
+  "initial_corrected_gradient_Eh_per_bohr": [
+    [
+      0.0,
+      0.0,
+      0.0003201276264226697
+    ],
+    [
+      0.0,
+      0.0,
+      -0.00032012762642288396
+    ]
+  ],
+  "force_old_sha256": "ec8a5c68d0499506531997e39bfc530efcedde075486dec84113d0f618b8b20a",
+  "force_corrected_sha256": "7ac9b831271e3c112616f8be9d3803fdde19ba21718971f7048418f5ede4426b",
+  "initial_energy_tolerance_Eh": 1e-09,
+  "initial_gradient_tolerance_Eh_per_bohr": 1e-08,
+  "raw_to_applied_gradient_tolerance": 1e-12,
+  "net_gradient_guard_Eh_per_bohr": 1e-07,
+  "axial_geometry_tolerance_bohr": 1e-08,
+  "legacy_reference_R_range_A": [
+    0.8,
+    3.7
+  ],
+  "BOHR_ANGSTROM": 0.52917721092,
+  "AU_TIME_FS": 0.02418884254,
+  "preassigned_energy_drift_pass_threshold": null,
+  "VQE_optimization_performed": false,
+  "network_training_performed": false,
+  "FCI_scanner_used_for_propagation": false,
+  "historical_CASCI_scanner_retained_for_diagnostics": true,
+  "duration_policy": "predeclared_short_approximately_10_vibrational_periods",
+  "old_baseline_frames": 11385,
+  "old_baseline_end_time_au": 28460.0
+}

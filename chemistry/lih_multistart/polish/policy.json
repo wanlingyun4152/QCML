@@ -1,0 +1,26 @@
+{
+  "version": "stage4_gradient_polish_v1",
+  "selection": "Only original seeds failing gradient_lt_1e_5 with every other original seed check and all three-start repeatability checks passing; all splits treated identically.",
+  "optimizer": {
+    "method": "L-BFGS-B",
+    "maxiter": 100,
+    "ftol": 1e-15,
+    "gtol": 1e-06,
+    "maxls": 40,
+    "maxcor": 20
+  },
+  "acceptance_thresholds_changed": false,
+  "label_selection_changed": false,
+  "split_changed": false,
+  "initialization": "Same seed lineage, warm restart from its saved terminal theta; L-BFGS history not restored.",
+  "optimization_protocol_extended": true,
+  "not_equivalent_to_original_uninterrupted_run": true,
+  "original_full_point_rerun": false,
+  "reference_replay_tolerances": {
+    "E_abs_Eh": 1e-09,
+    "gradient_inf_abs": 1e-08,
+    "state_abs": 1e-09
+  },
+  "ML_training_performed": false,
+  "ML_test_metrics_used_for_repair": false
+}

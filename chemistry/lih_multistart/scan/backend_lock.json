@@ -1,0 +1,16 @@
+{
+  "legacy_algebra/fermion_operator.py.txt": "08db78fe8271b1ea2312bc59955960659662e10a82dc6461ea6f24e779587225",
+  "legacy_algebra/manifest.json": "1b56033a09d279eb44a98133ccfb948b1a9984dea87b5260f2905de3d16bdab7",
+  "legacy_algebra/operators.py.txt": "c541fa7fe87b60a32fa28830dc277224316eee171f91872e0c3e42db0e73bf75",
+  "qsector/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "qsector/algebra.py": "cb825040d44865baa935c58327d9975f65505022432e3e964fbefd206d8506bb",
+  "qsector/ansatz.py": "c97b2cda5408ee78a110bbfb3eff687e166f68450a7de778ada8b38a7317f20b",
+  "qsector/sector.py": "22b170268b0114d79a38a22fda60d9db977adf464b06bb05ca3ee6970b62c944",
+  "qsector/validation.py": "59a77fa4115ef1389756fec677705a8b2bf8502bb9c3fbe326d59b3cf319f98d",
+  "scripts/collect.slurm": "d0355c27409ede6717752b51f993ad69a594887a13fe2de230d75d140737e71a",
+  "scripts/preflight.slurm": "4ab00f347a977d6d853908f232b6219d68156bf3304e6b651cfd50ba4323d1b4",
+  "scripts/run_pilot.slurm": "86397d414ca8d045958ff1e0c9497d5f027f35f8782c944b5208e9d31f16063c",
+  "scripts/submit_stage3.sh": "a11299089e80d1483786cfda4ea1beb2efe94aade76735d5c308a93a4a6c5eff",
+  "sector_vqe.py": "1a5b0c9ce76dc131dfaea6ebe47456983ca552174ff9dc1720fc75b1bfd6f3c1",
+  "tests/test_sector.py": "f12c6ff09d408a6b8aacb8516287439cb0079969206c712a1e264742c8837c9f"
+}

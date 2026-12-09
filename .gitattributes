@@ -1,2 +1,4 @@
-# Preserve input/source bytes for SHA256 checks.
+# Preserve archived CRLF/LF and SHA-256 identities on Windows and Linux.
 * -text
+*.py diff=python
+*.npz binary

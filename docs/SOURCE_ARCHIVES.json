@@ -1,0 +1,25 @@
+{
+  "sha256_by_original_filename": {
+    "QCML_FCI_Correction_20261114.zip": "626beca47d7939fbaa92edc238cc3fdd6a975cdf0f2f3bf002f8c14a3bb04f7c",
+    "QCML_FCI_VQE_Control_Results_20261127.zip": "c0b3134ea52b510b1425bdc6a784a3206c7003f08590443f0e3ae2637c9308b6",
+    "QCML_FewPoint_Source_and_Data.zip": "71facc85bcb91bc727378872dca2516756b52d7b03b6255683c9341eb48105df",
+    "QCML_GNN_Joint17_v1.zip": "e1669dfee6a8acd7cb653d6b67906a83f7a93ab4591d1b67730d9274063e0aca",
+    "QCML_GitHub_Code_TestInputs_v5.zip": "9c82eea5e800214a9a229eccbf2083148abeb9659d82fa5640a9f97d2d12a19e",
+    "QCML_Joint17_OriginalInputs_Finetune_v1_20261125.zip": "85196f96f1b9eeff018446ba1bf0e13d9a79ef4dbf5e3f8000c576562022d825",
+    "QCML_Legacy_Exact_Recovery.zip": "a105403171d601fc3b7c9f4793bce7fa181f2c59dfa915637bb45b02d1779944",
+    "QCML_LiH631_Finetuning_SampleSize.zip": "3e9231c83caabdd15c18cf351fb1e3b021d9b4737cf2a3396c6a44f09a820f58",
+    "QCML_N2_Finetuning_SampleSize.zip": "27b4a8f2a2a2beb5397330e0a93501470b5c647a02958ef3eb78c176becddcd3",
+    "QCML_R1C1_Cost_Analysis_v1.zip": "ebd56f66c5c1512ac39f64293b4e023dda14320f29da0d5f68eb915aa81d673b",
+    "QCML_SI_20261130.zip": "0601ef5db0656d12f0a6317faf8a0ca070404a4f4ff1a7fe71ebe171698a65cb",
+    "qcml_aimd_corrected_force_nve_short_v1.zip": "b230668ca110d8c3dfe1f1c0241836270056b5b264e3b3d068ed36cea605791c",
+    "qcml_gauge_probe_u5g0uqa4.tar.gz": "cc91ca1c72cdb2a5bd8f236bd3edbba7cb2dcf65067ad3a1ae79424e812951dd",
+    "qcml_matrix_audit_gpjjgavy.tar.gz": "6f535da6cba438aa670080d8ea9fa1caab700e13ba32933f85e67ead2a1a9c31",
+    "qcml_reference_stage2_audit_uaphw09e.tar.gz": "cf509cfa5d4ef343126f21a0503cd4adcd2f3db53b6e396ef234cd0f0298a4af",
+    "qcml_regauge_zhjp6ejq_audit.tar.gz": "df9e73ba0cf214d3ef13f24a3ca7736c47cf390bbe7f9e4941327f610ae1dce0",
+    "qcml_sector_vqe_stage3_v1.zip": "e77610518c5cc8576165142d9582ca4ed45d74d641b09b5f3fdd702da1d55819",
+    "qcml_stage4_polish_v1.zip": "40548eb09f55675305263a36d5c2c0e17c2ae0468c81c4dc6825658dc96baca8",
+    "qcml_uccsd_scan_stage4_v1.zip": "6523dc60aca6ba0e374179d413a03999132befbe529b24646b8387e49ac3617c",
+    "qcml_aimd_corrected_nve_jns3nkzp_audit.tar.gz": "459210aa97770c5745a3a1a6c060094124ed792d0609b6567e8f702f09aa7d4f"
+  },
+  "purpose": "Identify the exact manuscripts and upstream bundles. These archives are not included."
+}

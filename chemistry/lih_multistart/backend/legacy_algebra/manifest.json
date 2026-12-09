@@ -1,0 +1,10 @@
+{
+  "fermion_operator.py.txt": {
+    "sha256": "08db78fe8271b1ea2312bc59955960659662e10a82dc6461ea6f24e779587225",
+    "origin": "qcml_reference_stage2_audit_uaphw09e/source_support/vqechem/time/src_kupccgsd/fermion_operator.py"
+  },
+  "operators.py.txt": {
+    "sha256": "c541fa7fe87b60a32fa28830dc277224316eee171f91872e0c3e42db0e73bf75",
+    "origin": "qcml_reference_stage2_audit_uaphw09e/source_support/vqechem/time/src_kupccgsd/operators.py"
+  }
+}

@@ -1,0 +1,1 @@
+{"additional_grid_sizes":[4,6,24],"selection":"same endpoint-anchored, nearest-to-uniform training R rule used at 8, 12 and 16; no use of amplitudes, energy, fidelity or held-out labels","unchanged":"all epochs, eligibility of checkpoints, weights, seeds, validation/test splits, metrics","coincident_designs_at":[2,35]}

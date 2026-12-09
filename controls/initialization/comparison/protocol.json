@@ -1,0 +1,93 @@
+{
+  "FCI_Hamiltonians": "same saved integrals and orbital ordering as VQE and QCML",
+  "FCI_reference": "full-orbital FCI for LiH; exact active-space FCI (CASCI) for N2",
+  "all_zero_amplitudes_retained": true,
+  "architecture": {
+    "d_model": 64,
+    "dropout": 0.1,
+    "ff_dim": 256,
+    "heads": 2,
+    "layers": 2
+  },
+  "controls": {
+    "scratch_all_layers": {
+      "description": "Random initialization; all parameters trained from epoch 1 with learning rate 0.001; same remaining optimizer, validation and stopping rules",
+      "training": {
+        "backbone_lr": 0.001,
+        "batch_size": 64,
+        "checkpoint_selection": "minimum_validation_parameter_MSE_after_warmup",
+        "early_stopping_patience": 600,
+        "interface_lr": 0.001,
+        "log_every": 25,
+        "max_epochs": 3000,
+        "max_grad_norm": 0.1,
+        "min_lr": 1e-06,
+        "minimum_epochs": 1000,
+        "objective": "mean_squared_error_over_all_target_amplitudes",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 75,
+        "warmup_epochs": 0,
+        "weight_decay": 0.001
+      }
+    },
+    "scratch_matched": {
+      "description": "Random initialization; same optimizer groups, learning rates, 50-epoch head warm-up and selection protocol as fine-tuning",
+      "training": {
+        "backbone_lr": 0.0001,
+        "batch_size": 64,
+        "checkpoint_selection": "minimum_validation_parameter_MSE_after_warmup",
+        "early_stopping_patience": 600,
+        "interface_lr": 0.001,
+        "log_every": 25,
+        "max_epochs": 3000,
+        "max_grad_norm": 0.1,
+        "min_lr": 1e-06,
+        "minimum_epochs": 1000,
+        "objective": "mean_squared_error_over_all_target_amplitudes",
+        "scheduler_factor": 0.5,
+        "scheduler_patience": 75,
+        "warmup_epochs": 50,
+        "weight_decay": 0.001
+      }
+    }
+  },
+  "datasets": {
+    "lih_631gstar": {
+      "counts": {
+        "test": 30,
+        "train": 16,
+        "val": 30
+      },
+      "input_dim": 14,
+      "manifest_sha256": "738bf5719328a0b9d1671e6c0f8c517a31894190f7e4b012e72446e26fb3cf46",
+      "output_dim": 434
+    },
+    "n2": {
+      "counts": {
+        "test": 9,
+        "train": 35,
+        "val": 9
+      },
+      "input_dim": 16,
+      "manifest_sha256": "2be959f9244881b24be73546b551a118e8d01f33519809b4162c2046ccda4c1f",
+      "output_dim": 135
+    }
+  },
+  "fine_tuning_source": "original 17-task jointly pretrained Transformer, as pinned in the received run",
+  "head_initialization": "same seed 230000+s; weight std=0.001; bias from target training means",
+  "prediction_VQE_optimization_steps": 0,
+  "program_files_sha256": {
+    "controlled_comparison.py": "88786bd62f9bf598cd997aef77da37cd9ed49933b9a9d7585e52a46818df2930"
+  },
+  "protocol_sha256": "432612ee054df247555e3d2c4fc4cfb978619b8e744474b268dc80072835e2d2",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "selection": "minimum validation parameter MSE; no test or FCI selection",
+  "tasks": [
+    "lih_631gstar",
+    "n2"
+  ]
+}

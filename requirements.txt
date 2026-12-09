@@ -1,0 +1,9 @@
+# Four-way input and integrity check: only numpy is required.
+# Model training / plotting: use the package-specific requirements under transfer/ as needed.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+matplotlib
+pyscf

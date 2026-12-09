@@ -1,0 +1,56 @@
+{
+  "architecture": {
+    "d_model": 64,
+    "dropout": 0.1,
+    "ff_dim": 256,
+    "heads": 2,
+    "layers": 2
+  },
+  "training": {
+    "backbone_lr": 0.0001,
+    "batch_size": 64,
+    "checkpoint_selection": "minimum_validation_parameter_MSE_after_warmup",
+    "early_stopping_patience": 600,
+    "interface_lr": 0.001,
+    "log_every": 25,
+    "max_epochs": 3000,
+    "max_grad_norm": 0.1,
+    "min_lr": 1e-06,
+    "minimum_epochs": 1000,
+    "objective": "mean_squared_error_over_all_target_amplitudes",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 75,
+    "warmup_epochs": 50,
+    "weight_decay": 0.001
+  },
+  "target_data_sha256": "2be959f9244881b24be73546b551a118e8d01f33519809b4162c2046ccda4c1f",
+  "source_sha256": {
+    "0": "02a52938c7dde9f0fde580145e4f09d0bf040c97873b022b4649a80c181f8d82",
+    "1": "aaa8045ea64eaa4dd4bdd6d77facc87698d4ba4522f183e0100a40adfdc3af70",
+    "2": "2a6c8d758d27c22742cdd1f4e2d6168941c8e7d583483488cbeb7d245205a712"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "nested_sizes": [
+    2,
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    35
+  ],
+  "grid_sizes": [
+    8,
+    12,
+    16
+  ],
+  "endpoint": "per-seed energy RMSE versus same active-space VQE at all nine fixed test geometries",
+  "descriptive_criterion_mHa": 1.0,
+  "per_geometry_strict_mHa": 1.0,
+  "fixed_before_computation": true
+}
